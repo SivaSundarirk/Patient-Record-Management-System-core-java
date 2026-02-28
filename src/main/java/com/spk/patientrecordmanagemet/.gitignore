@@ -1,0 +1,5 @@
+.gradle/
+bulid/
+out/
+.idea/
+*.iml
